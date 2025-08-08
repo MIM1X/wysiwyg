@@ -1,0 +1,78 @@
+.page-body {
+  background-color: #fffdf8;
+}
+
+.wrapper {
+  width: 1110px;
+  margin: 0 auto;
+}
+
+.wysiwyg-wrapper {
+  font-family: 'Montserrat', 'Tahoma', sans-serif;
+}
+
+.wysiwyg-wrapper h1 {
+  font-size: 48px;
+  font-weight: 500;
+
+  margin-bottom: 32px;
+}
+
+.wysiwyg-wrapper h2 {
+  font-size: 40px;
+  font-weight: 500;
+
+  margin-bottom: 56px;
+}
+
+.wysiwyg-wrapper h3 {
+  font-size: 32px;
+  font-weight: 500;
+
+  margin-bottom: 34px;
+}
+
+.wysiwyg-wrapper p {
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+
+  margin-bottom: 32px;
+}
+
+.wysiwyg-wrapper ul,
+.wysiwyg-wrapper ol {
+  display: grid;
+  gap: 8px;
+  font-size: 18px;
+  line-height: 150%;
+  font-weight: 400;
+
+  margin-bottom: 50px;
+
+  padding-left: 18px;
+}
+
+.wysiwyg-wrapper ul {
+  list-style-image: url("data:image/svg+xml;charset=UTF-8,%3csvg width='12' height='13' viewBox='0 0 12 13' fill='none' xmlns='http://www.w3.org/2000/svg'%3e%3crect x='5.65686' y='0.84314' width='8' height='8' transform='rotate(45 5.65686 0.84314)' fill='%23F5D581'/%3e%3c/svg%3e ");
+}
+
+.wysiwyg-wrapper ul li {
+  padding-left: 12px;
+}
+
+.wysiwyg-wrapper blockquote {
+  font-weight: 300;
+  font-size: 24px;
+  font-style: italic;
+  line-height: 150%;
+  text-align: center;
+
+  width: 732px;
+
+  margin: 60px auto;
+  padding: 40px 100px;
+
+  border-top: 1px solid #f5d581;
+  border-bottom: 1px solid #f5d581;
+}
